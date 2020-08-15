@@ -1,4 +1,4 @@
-This program runs on Linux only. This program takes a tex equation as input and produces an svg file of the equation using LaTeX. Type your equation below as you type in a LaTeX compiler. The scale factor (non zero integers) scales your svg file by the input given. Typical values for scale input are 1(no scaling),10,100. The output will be written in output.svg file.
+This program runs on Linux only. This program takes a tex equation as input and produces an svg file of the equation using LaTeX. Type your equation below as you type in a LaTeX compiler. The scale factor (non zero integers) scales your svg file by the input given. Typical values for scale input are 1(no scaling),10,100. To use output files in blender, use scaling=100, for inkscape, use scaling=10. The output will be written in output.svg file.
 
 * Equation with no scaling
   ![](https://github.com/bornimation/latex-to-svg/blob/master/output1.svg)
